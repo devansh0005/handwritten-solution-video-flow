@@ -6,14 +6,6 @@ How a maths question becomes a finished handwritten-solution video — and how t
 
 The output is a video where the solution is written out as handwriting on top of the original question slide, synced word-by-word to the teacher's narration. The question slide, the voice and the answer are untouched — only the handwritten annotation layer is generated.
 
-## The prompt that started it
-
-After the first version, the feedback was: the writing looked like a bot moment — a pointer sliding horizontally while text appeared automatically. The ask was to write the way a human writes:
-
-> "If I want to write a letter M, first I draw the vertical line upwards, then downwards, then upwards, then downwards, and my M is completed. Similarly, H: I will draw a small vertical line, then from the middle of that line I will draw a horizontal line, and then join the vertical line. The pointer should move exactly in that way."
-
-That is what this repo builds. The pen follows the real strokes of each letter — M is drawn up-down-up-down, H is stem, crossbar, stem, the dot on an i comes last, a √ is drawn tick first, then its bar, then the contents under it — and it lifts and moves fast between strokes instead of sliding through them.
-
 ## The output video (demo)
 
 The locked video this flow produces: **"Find the distance between the points A (1, 2) and (4, 6)" — answer 5 units, Option (C).** 1920×1080, 30 fps, 70.9 seconds.
