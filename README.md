@@ -4,7 +4,7 @@ How a maths question becomes a finished handwritten-solution video — and how t
 
 ## What this is
 
-The output is a video where the solution is written out as handwriting on top of the original question slide, synced word-by-word to the teacher's narration. The question slide, the voice and the answer are untouched — only the handwritten annotation layer is generated.
+The output is a video where the solution is written out as handwriting on top of the original question slide, synced word-by-word to the teacher's narration. 
 
 ## The output video (demo)
 
@@ -14,7 +14,7 @@ Demo video (Google Drive): https://drive.google.com/file/d/17xosBauazB6AycMbZWMB
 
 ## How it was built with Muse — the tool / process
 
-Muse built this as a code pipeline, not a screen recording. Every file is in this repo, and every step below maps to a file, so the whole process can be followed and re-run from here alone — no walk-through video is needed.
+Muse built this as a code pipeline. Every file is in this repo, and every step below maps to a file, so the whole process can be followed and re-run from here alone — no walk-through video is needed.
 
 ### Inputs
 
