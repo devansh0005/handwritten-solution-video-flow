@@ -2,7 +2,7 @@
 
 ## What this does
 
-This takes a static question image plus the teacher's narration audio and automatically produces the annotation layer synced to the audio. The output is a video where the solution is written out as handwriting on top of the original question slide, synced word-by-word to the narration. The question slide, the voice and the answer are untouched — only the handwritten annotation layer is generated.
+This takes question plus the teacher's narration audio and automatically produces the annotation layer synced to the audio. The output is a video where the solution is written out as handwriting on top of the original question slide, synced word-by-word to the narration. The question slide, the voice and the answer are untouched — only the handwritten annotation layer is generated.
 
 The video this flow produces: **"Find the distance between the points A (1, 2) and (4, 6)" — answer 5 units, Option (C).** 1920×1080, 30 fps, 70.9 seconds.
 
@@ -29,14 +29,9 @@ flowchart LR
 6. **Finish + encode** — the correct option is circled in red with a green check, "Thank you!" fades in, and the video is encoded as 1080p MP4 at 30 fps with the audio normalised to −16 LUFS.
 7. **Upload** — the finished MP4 is uploaded to the final-assets Google Drive folder.
 
-## The prompt behind the writing
 
-The first version revealed the text with a horizontal wipe, which looked like a bot moment — a pointer sliding horizontally while text appeared automatically. The fix that was asked for was to write the way a human writes:
 
-> "If I want to write a letter M, first I draw the vertical line upwards, then downwards, then upwards, then downwards, and my M is completed. Similarly, H: I will draw a small vertical line, then from the middle of that line I will draw a horizontal line, and then join the vertical line. The pointer should move exactly in that way."
-
-That is what this builds. The pen follows the real strokes of each letter — M is drawn up-down-up-down, H is stem, crossbar, stem, the dot on an i comes last, a √ is drawn tick first, then its bar, then the contents under it — and it lifts and moves fast between strokes instead of sliding through them.
-
+The pen follows the real strokes of each letter.
 ## The stroke engine
 
 `engine/strokes.py` turns a font glyph into real pen strokes:
@@ -76,7 +71,6 @@ python3 engine/build_video_v3.py full
 
 Dependencies: Python 3.12, Pillow, numpy, scipy, faster-whisper, ffmpeg. No scikit-image, no OpenCV.
 
-One honest note: the stroke engine and the transcription are generic and work for any question. The line layout inside `build_video_v3.py` (which lines are written, and at which word times) is written per question.
 
 ## Tools used
 
