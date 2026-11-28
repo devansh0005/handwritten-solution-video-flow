@@ -1,4 +1,4 @@
-# Handwritten Solution Video — Automation Flow
+#  Video — Automation Flow
 
 How a maths question becomes a finished handwritten-solution video — and how the same video gets made from just a text question.
 
