@@ -86,15 +86,10 @@ python3 engine/build_video_v3.py full
 
 Dependencies: Python 3.12, Pillow, numpy, scipy, faster-whisper, ffmpeg. No scikit-image, no OpenCV.
 
-Two honest notes: the stroke engine and the transcription are generic and work for any question. The line layout inside `build_video_v3.py` (which lines are written, and at which word times) is written per question — that is the part the future flow below generates automatically.
-
-### Why v3, not v2
-
-v2 revealed the text with a horizontal wipe — it looked like a pointer sliding across while text appeared on its own. v3 replaced the wipe with the stroke engine above, so every letter is actually drawn.
 
 ## Where it goes next
 
-From the assets folder, the video can go straight to Instagram, YouTube, or anywhere else — that publishing automation can be built too.
+From the assets folder, the video can go straight to Instagram, YouTube, Drive or anywhere else — that publishing automation can be built too.
 
 ## Alternate way — same automation, Claude instead of Muse
 
